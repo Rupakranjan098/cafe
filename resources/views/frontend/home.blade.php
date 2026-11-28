@@ -22,7 +22,7 @@
     <div class="absolute bottom-12 left-12 w-[400px] h-[400px] bg-[#e9b66b]/12 rounded-full blur-[130px] pointer-events-none"></div>
 
     <!-- Floating 3D Manual Controls Deck (Centered Below Navbar - Matches Reference) -->
-    <div class="w-full flex items-center justify-center gap-2 sm:gap-3 pt-24 sm:pt-28 pb-1 px-4 z-40 relative">
+    <div class="w-full flex items-center justify-center gap-2 sm:gap-3 pt-20 sm:pt-28 pb-1 px-4 z-40 relative">
         <div class="flex items-center gap-1.5 p-1.5 rounded-full bg-[#0e0a08]/90 backdrop-blur-2xl border border-st-gold/30 shadow-[0_8px_32px_rgba(0,0,0,0.65),0_0_25px_rgba(233,182,107,0.15)]">
             <!-- Play/Pause Toggle -->
             <button type="button" onclick="toggle3DAnimation()" id="ctrlPlayPause" class="w-8 h-8 rounded-full bg-white/5 hover:bg-st-gold hover:text-st-dark text-st-cream flex items-center justify-center transition border border-white/10 text-xs shadow-sm" title="Play / Pause Animation">
@@ -59,12 +59,12 @@
     </div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 py-4 lg:py-6">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-4 items-center min-h-[70vh]">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-4 items-center min-h-[70vh]">
 
             <!-- ============================================================= -->
-            <!-- HERO LEFT CONTENT (EXACT MATCH TO USER REFERENCE SCREEN)      -->
+            <!-- HERO BLOCK 1: CATEGORY & TITLE (Mobile Order 1, Desktop Col 5) -->
             <!-- ============================================================= -->
-            <div class="lg:col-span-5 space-y-6 z-20">
+            <div class="order-1 lg:col-span-5 space-y-4 sm:space-y-6 z-20">
                 
                 <!-- Small Category Tag with Seedling/Coffee Icon (e.g., "01 — ICED CARAMEL COFFEE") -->
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-st-gold/30 backdrop-blur-md">
@@ -77,12 +77,12 @@
 
                 <!-- Main Editorial Heading ("Caramel Cloud") with Artistic Golden Swoosh -->
                 <div class="relative">
-                    <h1 class="font-serif italic lg:not-italic text-5xl sm:text-6xl xl:text-7xl font-extrabold text-[#fff0d8] tracking-tight leading-[1.05] drop-shadow-2xl">
+                    <h1 class="font-serif italic lg:not-italic text-4xl sm:text-6xl xl:text-7xl font-extrabold text-[#fff0d8] tracking-tight leading-[1.05] drop-shadow-2xl">
                         <span id="heroTitle">Caramel Cloud</span>
                     </h1>
                     
                     <!-- Elegant Flowing Golden Swoosh Underline (Matches Reference Screenshot) -->
-                    <div class="relative w-full max-w-sm sm:max-w-md -mt-1 sm:-mt-2 mb-2 pointer-events-none select-none">
+                    <div class="relative w-full max-w-xs sm:max-w-md -mt-1 sm:-mt-2 mb-2 pointer-events-none select-none">
                         <svg viewBox="0 0 320 28" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
                             <path d="M4 14C85 24 185 26 316 6" stroke="url(#goldenSwooshGrad)" stroke-width="3.5" stroke-linecap="round"/>
                             <defs>
@@ -101,52 +101,13 @@
                     </p>
                 </div>
 
-                <!-- Product Description -->
-                <p id="heroDescription" class="text-[#fff0d8]/85 text-sm sm:text-base max-w-md font-light leading-relaxed">
-                    Rich espresso, golden caramel and silky cream in every indulgent sip.
-                </p>
-
-                <!-- Ingredient Tags: ESPRESSO | GOLDEN CARAMEL | SILKY CREAM -->
-                <div>
-                    <div id="heroIngredients" class="flex flex-wrap items-center gap-2.5">
-                        <span class="px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-wider text-[#fff0d8]/90 uppercase hover:border-st-gold/50 transition">
-                            ESPRESSO
-                        </span>
-                        <span class="px-4 py-1.5 rounded-full bg-st-caramel/25 border border-st-caramel/60 text-xs font-semibold tracking-wider text-st-gold uppercase shadow-glow-caramel">
-                            GOLDEN CARAMEL
-                        </span>
-                        <span class="px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-wider text-[#fff0d8]/90 uppercase hover:border-st-gold/50 transition">
-                            SILKY CREAM
-                        </span>
-                    </div>
-                </div>
-
-                <!-- Price Pill & Primary Action CTA (Matches Reference) -->
-                <div class="pt-2 flex flex-wrap items-center gap-4 sm:gap-6">
-                    <button id="heroOrderBtn" onclick="orderActiveDrink()" class="btn-shimmer btn-magnetic bg-gradient-to-r from-[#5a2818] via-[#8B4513] to-[#C47B43] hover:from-st-caramel hover:to-st-gold text-[#fff0d8] font-bold text-xs uppercase tracking-widest px-8 py-3.5 rounded-full border border-st-gold/70 shadow-glow-caramel hover:scale-105 active:scale-95 transition-all duration-300 flex items-center gap-2.5">
-                        <span>GOLDEN CARAMEL</span>
-                        <i class="fa-solid fa-arrow-right text-xs"></i>
-                    </button>
-
-                    <div class="px-5 py-2.5 rounded-full bg-black/45 border border-st-gold/40 backdrop-blur-md shadow-lg flex items-center gap-2">
-                        <span class="text-[9px] uppercase tracking-widest text-[#fff0d8]/60 font-bold">FROM</span>
-                        <span id="heroPrice" class="font-cinzel text-xl sm:text-2xl font-black text-st-gold">
-                            $6.50
-                        </span>
-                        <i class="fa-solid fa-seedling text-xs text-st-gold"></i>
-                    </div>
-
-                    <a id="heroExploreBtn" href="{{ route('menu') }}" class="btn-magnetic px-5 py-3 rounded-full border border-white/15 text-st-cream hover:text-st-gold hover:border-st-gold/50 text-xs font-bold uppercase tracking-wider transition">
-                        Explore Menu
-                    </a>
-                </div>
-
             </div>
 
             <!-- ============================================================= -->
-            <!-- HERO RIGHT: 3D THREE.JS WEBGL COFFEE CANVAS                   -->
+            <!-- HERO BLOCK 2: 3D THREE.JS WEBGL COFFEE CANVAS                 -->
+            <!-- (Mobile Order 2: Right under Title; Desktop: Col 7, Row-Span 2)-->
             <!-- ============================================================= -->
-            <div class="lg:col-span-7 relative flex justify-center items-center h-[540px] sm:h-[640px] lg:h-[740px] w-full">
+            <div class="order-2 lg:col-span-7 lg:row-span-2 relative flex justify-center items-center h-[360px] sm:h-[480px] lg:h-[740px] w-full my-2 lg:my-0">
                 
                 <!-- 3D Canvas Container -->
                 <div id="canvas-container" class="relative w-full h-full flex items-center justify-center cursor-grab active:cursor-grabbing select-none">
@@ -158,7 +119,55 @@
                     </div>
 
                     <!-- Ambient Center Glow Behind 3D Cup -->
-                    <div id="cupGlow" class="absolute w-80 h-80 sm:w-[420px] sm:h-[420px] rounded-full bg-st-caramel/30 blur-3xl pointer-events-none transition-colors duration-700"></div>
+                    <div id="cupGlow" class="absolute w-72 h-72 sm:w-[420px] sm:h-[420px] rounded-full bg-st-caramel/30 blur-3xl pointer-events-none transition-colors duration-700"></div>
+                </div>
+
+            </div>
+
+            <!-- ============================================================= -->
+            <!-- HERO BLOCK 3: DESCRIPTION, TAGS & CTA BUTTONS                 -->
+            <!-- (Mobile Order 3; Desktop: Col 5)                              -->
+            <!-- ============================================================= -->
+            <div class="order-3 lg:col-span-5 space-y-5 sm:space-y-6 z-20">
+
+                <!-- Product Description -->
+                <p id="heroDescription" class="text-[#fff0d8]/85 text-sm sm:text-base max-w-md font-light leading-relaxed">
+                    Rich espresso, golden caramel and silky cream in every indulgent sip.
+                </p>
+
+                <!-- Ingredient Tags: ESPRESSO | GOLDEN CARAMEL | SILKY CREAM -->
+                <div>
+                    <div id="heroIngredients" class="flex flex-wrap items-center gap-2 sm:gap-2.5">
+                        <span class="px-3.5 sm:px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-[11px] sm:text-xs font-semibold tracking-wider text-[#fff0d8]/90 uppercase hover:border-st-gold/50 transition">
+                            ESPRESSO
+                        </span>
+                        <span class="px-3.5 sm:px-4 py-1.5 rounded-full bg-st-caramel/25 border border-st-caramel/60 text-[11px] sm:text-xs font-semibold tracking-wider text-st-gold uppercase shadow-glow-caramel">
+                            GOLDEN CARAMEL
+                        </span>
+                        <span class="px-3.5 sm:px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-[11px] sm:text-xs font-semibold tracking-wider text-[#fff0d8]/90 uppercase hover:border-st-gold/50 transition">
+                            SILKY CREAM
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Price Pill & Primary Action CTA (Matches Reference) -->
+                <div class="pt-2 flex flex-wrap items-center gap-3 sm:gap-6">
+                    <button id="heroOrderBtn" onclick="orderActiveDrink()" class="btn-shimmer btn-magnetic bg-gradient-to-r from-[#5a2818] via-[#8B4513] to-[#C47B43] hover:from-st-caramel hover:to-st-gold text-[#fff0d8] font-bold text-xs uppercase tracking-widest px-6 sm:px-8 py-3.5 rounded-full border border-st-gold/70 shadow-glow-caramel hover:scale-105 active:scale-95 transition-all duration-300 flex items-center gap-2.5">
+                        <span>GOLDEN CARAMEL</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+
+                    <div class="px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-black/45 border border-st-gold/40 backdrop-blur-md shadow-lg flex items-center gap-2">
+                        <span class="text-[9px] uppercase tracking-widest text-[#fff0d8]/60 font-bold">FROM</span>
+                        <span id="heroPrice" class="font-cinzel text-xl sm:text-2xl font-black text-st-gold">
+                            $6.50
+                        </span>
+                        <i class="fa-solid fa-seedling text-xs text-st-gold"></i>
+                    </div>
+
+                    <a id="heroExploreBtn" href="{{ route('menu') }}" class="btn-magnetic px-4 sm:px-5 py-2.5 sm:py-3 rounded-full border border-white/15 text-st-cream hover:text-st-gold hover:border-st-gold/50 text-xs font-bold uppercase tracking-wider transition">
+                        Explore Menu
+                    </a>
                 </div>
 
             </div>
@@ -169,10 +178,10 @@
     <!-- ===================================================================== -->
     <!-- BOTTOM HERO BAR: CURATED DRINK SLIDER                                 -->
     <!-- ===================================================================== -->
-    <div class="absolute bottom-3 left-0 right-0 z-30 px-4 sm:px-8 flex items-center justify-end pointer-events-none">
+    <div class="relative lg:absolute bottom-0 lg:bottom-3 left-0 right-0 z-30 px-4 sm:px-8 flex items-center justify-center lg:justify-end mt-6 lg:mt-0 pointer-events-none">
 
-        <!-- Bottom Right: Interactive Curated Drinks Slider Bar -->
-        <div class="pointer-events-auto ml-auto flex items-center gap-3 sm:gap-4 bg-[#0e0a08]/90 backdrop-blur-2xl border border-white/12 rounded-full px-4 sm:px-6 py-2.5 shadow-[0_12px_40px_rgba(0,0,0,0.6)]">
+        <!-- Interactive Curated Drinks Slider Bar (Centered on Mobile, Right on Desktop) -->
+        <div class="pointer-events-auto flex items-center gap-2 sm:gap-4 bg-[#0e0a08]/90 backdrop-blur-2xl border border-white/12 rounded-full px-3.5 sm:px-6 py-2 sm:py-2.5 shadow-[0_12px_40px_rgba(0,0,0,0.6)] max-w-full overflow-hidden">
             
             <!-- Previous Button -->
             <button onclick="prevDrink()" aria-label="Previous Drink" class="w-8 h-8 rounded-full bg-white/5 hover:bg-white/20 text-st-cream hover:text-st-gold flex items-center justify-center transition border border-white/10 text-xs">
@@ -1168,7 +1177,12 @@
     let previousPointerPosition = { x: 0, y: 0 };
     let velocity = { x: 0, y: 0 };
     let dragDist = 0;
-    const defaultCameraZ = 14.8;
+    function getResponsiveCameraZ() {
+        if (window.innerWidth < 640) return 18.2;
+        if (window.innerWidth < 1024) return 16.5;
+        return 14.8;
+    }
+    let defaultCameraZ = getResponsiveCameraZ();
     const minCameraZ = 7.5;
     const maxCameraZ = 22.0;
     let isCinematicPlaying = false;
@@ -2047,6 +2061,10 @@
         const width = container.clientWidth;
         const height = container.clientHeight;
         camera.aspect = width / height;
+        defaultCameraZ = getResponsiveCameraZ();
+        if (!isDragging && !isCinematicPlaying) {
+            camera.position.z = defaultCameraZ;
+        }
         camera.updateProjectionMatrix();
         renderer.setSize(width, height);
     }
@@ -2159,6 +2177,7 @@
             showToast('✦ Cinematic Coffee Presentation Playing...', 'info');
         }
 
+        defaultCameraZ = getResponsiveCameraZ();
         const tl = gsap.timeline({
             onComplete: () => {
                 isCinematicPlaying = false;
@@ -2191,6 +2210,7 @@
         if (!cupGroup || !camera) return;
         velocity = { x: 0, y: 0 };
         autoRotate = true;
+        defaultCameraZ = getResponsiveCameraZ();
         const icon = document.getElementById('ctrlPlayPauseIcon');
         if (icon) {
             icon.classList.remove('fa-play');

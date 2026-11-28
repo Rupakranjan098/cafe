@@ -318,15 +318,15 @@
                 </nav>
 
                 <!-- Right: Ambient Toggle, Search, Cart, Account & Order Now Button -->
-                <div class="flex items-center space-x-2 sm:space-x-3 shrink-0">
+                <div class="flex items-center space-x-1.5 sm:space-x-3 shrink-0">
                     
                     <!-- Ambient Theme / Lighting Glow Toggle -->
-                    <button onclick="toggleAmbientLighting()" id="ambientLightBtn" aria-label="Toggle Lighting" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/5 hover:bg-white/10 text-amber-300 hover:text-amber-200 flex items-center justify-center transition border border-amber-300/40 shadow-[0_0_15px_rgba(251,191,36,0.3)]" title="Toggle Roastery Warm Glow">
+                    <button onclick="toggleAmbientLighting()" id="ambientLightBtn" aria-label="Toggle Lighting" class="hidden sm:flex w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/5 hover:bg-white/10 text-amber-300 hover:text-amber-200 items-center justify-center transition border border-amber-300/40 shadow-[0_0_15px_rgba(251,191,36,0.3)]" title="Toggle Roastery Warm Glow">
                         <i class="fa-solid fa-sun text-xs sm:text-sm"></i>
                     </button>
 
                     <!-- Search Icon Trigger -->
-                    <button onclick="toggleSearchModal()" aria-label="Search Menu" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/5 hover:bg-white/10 text-st-cream/80 hover:text-st-gold flex items-center justify-center transition border border-white/10">
+                    <button onclick="toggleSearchModal()" aria-label="Search Menu" class="hidden sm:flex w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/5 hover:bg-white/10 text-st-cream/80 hover:text-st-gold items-center justify-center transition border border-white/10">
                         <i class="fa-solid fa-magnifying-glass text-xs sm:text-sm"></i>
                     </button>
 
@@ -383,29 +383,20 @@
                         </div>
                     </div>
                     @else
-                    <a href="{{ route('login') }}" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold text-st-cream/90 hover:text-white border border-white/20 hover:border-st-gold/60 px-3.5 py-1.5 sm:py-2 rounded-full hover:bg-white/5 transition shadow-sm">
+                    <a href="{{ route('login') }}" class="hidden md:inline-flex items-center gap-1.5 text-xs font-semibold text-st-cream/90 hover:text-white border border-white/20 hover:border-st-gold/60 px-3.5 py-1.5 sm:py-2 rounded-full hover:bg-white/5 transition shadow-sm">
                         <i class="fa-regular fa-user text-xs"></i>
                         <span>Sign In</span>
                     </a>
                     @endauth
 
                     <!-- Order Now Button (Golden Gradient Pill with Arrow) -->
-                    <a href="{{ route('menu') }}" class="btn-shimmer inline-flex items-center gap-2 bg-gradient-to-r from-[#d98236] via-[#e9b66b] to-[#d98236] text-[#120a06] px-5 sm:px-6 py-2 sm:py-2.5 rounded-full text-xs font-black uppercase tracking-widest shadow-[0_4px_25px_rgba(233,182,107,0.38)] hover:scale-105 active:scale-95 transition-all duration-300 shrink-0">
+                    <a href="{{ route('menu') }}" class="btn-shimmer inline-flex items-center gap-1.5 sm:gap-2 bg-gradient-to-r from-[#d98236] via-[#e9b66b] to-[#d98236] text-[#120a06] px-3.5 sm:px-6 py-1.5 sm:py-2.5 rounded-full text-[10px] sm:text-xs font-black uppercase tracking-wider sm:tracking-widest shadow-[0_4px_25px_rgba(233,182,107,0.38)] hover:scale-105 active:scale-95 transition-all duration-300 shrink-0 whitespace-nowrap">
                         <span>ORDER NOW</span>
-                        <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                        <i class="fa-solid fa-arrow-right text-[9px] sm:text-[11px]"></i>
                     </a>
 
                     <!-- Mobile Hamburger Menu Button -->
-                    <button onclick="toggleMobileMenu()" aria-label="Toggle Navigation Menu" class="lg:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/5 hover:bg-white/10 text-st-cream flex items-center justify-center transition border border-white/10">
-                        <i id="menuIcon" class="fa-solid fa-bars text-sm"></i>
-                    </button>
-                </div>
-
-            </div>
-        </div>
-
-                    <!-- Mobile Hamburger Menu Button -->
-                    <button onclick="toggleMobileMenu()" aria-label="Toggle Navigation Menu" class="lg:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/5 hover:bg-white/10 text-st-cream flex items-center justify-center transition border border-white/10">
+                    <button onclick="toggleMobileMenu()" aria-label="Toggle Navigation Menu" class="lg:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/5 hover:bg-white/10 text-st-cream flex items-center justify-center transition border border-white/10 shrink-0">
                         <i id="menuIcon" class="fa-solid fa-bars text-sm"></i>
                     </button>
                 </div>
@@ -486,10 +477,10 @@
     <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $globalSettings['whatsapp_number'] ?? '15557478436') }}?text={{ urlencode('Hello CAFE! I would like to enquire about your signature cloud drinks and coffee atelier.') }}" 
        target="_blank" 
        rel="noopener noreferrer"
-       class="fixed bottom-6 right-6 z-40 bg-gradient-to-r from-st-caramel to-st-gold text-st-dark w-14 h-14 rounded-full flex items-center justify-center shadow-glow-gold hover:scale-110 active:scale-95 transition-all duration-300 group border border-st-gold/40"
+       class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 bg-gradient-to-r from-st-caramel to-st-gold text-st-dark w-11 h-11 sm:w-14 sm:h-14 rounded-full flex items-center justify-center shadow-glow-gold hover:scale-110 active:scale-95 transition-all duration-300 group border border-st-gold/40"
        title="Chat with CAFE Barista Concierge">
-        <i class="fa-brands fa-whatsapp text-2xl text-st-dark"></i>
-        <span class="absolute right-16 bg-st-obsidian text-st-gold text-xs font-bold px-3 py-1.5 rounded-xl whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl border border-st-gold/20 pointer-events-none">
+        <i class="fa-brands fa-whatsapp text-xl sm:text-2xl text-st-dark"></i>
+        <span class="absolute right-14 sm:right-16 bg-st-obsidian text-st-gold text-xs font-bold px-3 py-1.5 rounded-xl whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl border border-st-gold/20 pointer-events-none">
             Barista Concierge
         </span>
     </a>
