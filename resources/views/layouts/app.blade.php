@@ -268,6 +268,9 @@
 <body id="pageBody" class="bg-st-dark text-st-cream antialiased min-h-screen flex flex-col ambient-radial-glow selection:bg-st-caramel selection:text-white">
 
 
+    <!-- Top Status Bar & Scroll Mask (prevents page text from bleeding above floating nav) -->
+    <div class="fixed top-0 left-0 right-0 h-16 sm:h-20 bg-gradient-to-b from-[#0e0805] via-[#0e0805]/95 to-transparent pointer-events-none z-40 backdrop-blur-sm"></div>
+
     <!-- Floating Pill Header (Exact Match to Atelier Reference Design) -->
     <header id="floating-pill-nav" class="fixed top-3 sm:top-4 left-1/2 -translate-x-1/2 z-50 w-[94%] max-w-7xl transition-all duration-300 floating-pill-nav">
         <div class="rounded-full border border-st-gold/30 bg-[#0e0805]/90 backdrop-blur-2xl px-4 sm:px-6 py-2.5 shadow-[0_15px_45px_rgba(0,0,0,0.85),0_0_30px_rgba(233,182,107,0.18)] hover:border-st-gold/50 transition-all duration-300">
@@ -477,10 +480,10 @@
     <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $globalSettings['whatsapp_number'] ?? '15557478436') }}?text={{ urlencode('Hello CAFE! I would like to enquire about your signature cloud drinks and coffee atelier.') }}" 
        target="_blank" 
        rel="noopener noreferrer"
-       class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 bg-gradient-to-r from-st-caramel to-st-gold text-st-dark w-11 h-11 sm:w-14 sm:h-14 rounded-full flex items-center justify-center shadow-glow-gold hover:scale-110 active:scale-95 transition-all duration-300 group border border-st-gold/40"
+       class="fixed bottom-3 right-3 sm:bottom-6 sm:right-6 z-40 bg-gradient-to-r from-st-caramel to-st-gold text-st-dark w-10 h-10 sm:w-14 sm:h-14 rounded-full flex items-center justify-center shadow-glow-gold hover:scale-110 active:scale-95 transition-all duration-300 group border border-st-gold/40"
        title="Chat with CAFE Barista Concierge">
-        <i class="fa-brands fa-whatsapp text-xl sm:text-2xl text-st-dark"></i>
-        <span class="absolute right-14 sm:right-16 bg-st-obsidian text-st-gold text-xs font-bold px-3 py-1.5 rounded-xl whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl border border-st-gold/20 pointer-events-none">
+        <i class="fa-brands fa-whatsapp text-lg sm:text-2xl text-st-dark"></i>
+        <span class="absolute right-12 sm:right-16 bg-st-obsidian text-st-gold text-xs font-bold px-3 py-1.5 rounded-xl whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl border border-st-gold/20 pointer-events-none">
             Barista Concierge
         </span>
     </a>

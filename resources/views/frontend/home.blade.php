@@ -22,7 +22,7 @@
     <div class="absolute bottom-12 left-12 w-[400px] h-[400px] bg-[#e9b66b]/12 rounded-full blur-[130px] pointer-events-none"></div>
 
     <!-- Floating 3D Manual Controls Deck (Centered Below Navbar - Matches Reference) -->
-    <div class="w-full flex items-center justify-center gap-2 sm:gap-3 pt-20 sm:pt-28 pb-1 px-4 z-40 relative">
+    <div class="w-full flex items-center justify-center gap-2 sm:gap-3 pt-14 sm:pt-28 pb-1 px-4 z-40 relative">
         <div class="flex items-center gap-1.5 p-1.5 rounded-full bg-[#0e0a08]/90 backdrop-blur-2xl border border-st-gold/30 shadow-[0_8px_32px_rgba(0,0,0,0.65),0_0_25px_rgba(233,182,107,0.15)]">
             <!-- Play/Pause Toggle -->
             <button type="button" onclick="toggle3DAnimation()" id="ctrlPlayPause" class="w-8 h-8 rounded-full bg-white/5 hover:bg-st-gold hover:text-st-dark text-st-cream flex items-center justify-center transition border border-white/10 text-xs shadow-sm" title="Play / Pause Animation">
@@ -58,18 +58,18 @@
         </div>
     </div>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 py-4 lg:py-6">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-4 items-center min-h-[70vh]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 py-2 sm:py-4 lg:py-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-4 items-center min-h-[70vh]">
 
             <!-- ============================================================= -->
             <!-- HERO BLOCK 1: CATEGORY & TITLE (Mobile Order 1, Desktop Col 5) -->
             <!-- ============================================================= -->
-            <div class="order-1 lg:col-span-5 space-y-4 sm:space-y-6 z-20">
+            <div class="order-1 lg:col-span-5 space-y-3 sm:space-y-6 z-20">
                 
                 <!-- Small Category Tag with Seedling/Coffee Icon (e.g., "01 — ICED CARAMEL COFFEE") -->
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-st-gold/30 backdrop-blur-md">
                     <i class="fa-solid fa-seedling text-st-gold text-xs"></i>
-                    <span id="heroCategory" class="text-st-gold text-xs sm:text-sm font-bold tracking-[0.25em] uppercase font-mono">
+                    <span id="heroCategory" class="text-st-gold text-[11px] sm:text-sm font-bold tracking-[0.2em] sm:tracking-[0.25em] uppercase font-mono">
                         01 — ICED CARAMEL COFFEE
                     </span>
                     <span class="sr-only">Daily Brew Heaven</span>
@@ -82,7 +82,7 @@
                     </h1>
                     
                     <!-- Elegant Flowing Golden Swoosh Underline (Matches Reference Screenshot) -->
-                    <div class="relative w-full max-w-xs sm:max-w-md -mt-1 sm:-mt-2 mb-2 pointer-events-none select-none">
+                    <div class="relative w-full max-w-xs sm:max-w-md -mt-1 sm:-mt-2 mb-1.5 pointer-events-none select-none">
                         <svg viewBox="0 0 320 28" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
                             <path d="M4 14C85 24 185 26 316 6" stroke="url(#goldenSwooshGrad)" stroke-width="3.5" stroke-linecap="round"/>
                             <defs>
@@ -96,7 +96,7 @@
                     </div>
 
                     <!-- Subheading ("SWEET MEETS BOLD.") -->
-                    <p id="heroSubtitle" class="text-st-gold font-syne font-extrabold text-xs sm:text-sm tracking-[0.25em] uppercase mt-2">
+                    <p id="heroSubtitle" class="text-st-gold font-syne font-extrabold text-[11px] sm:text-sm tracking-[0.2em] sm:tracking-[0.25em] uppercase mt-1">
                         SWEET MEETS BOLD.
                     </p>
                 </div>
@@ -107,7 +107,7 @@
             <!-- HERO BLOCK 2: 3D THREE.JS WEBGL COFFEE CANVAS                 -->
             <!-- (Mobile Order 2: Right under Title; Desktop: Col 7, Row-Span 2)-->
             <!-- ============================================================= -->
-            <div class="order-2 lg:col-span-7 lg:row-span-2 relative flex justify-center items-center h-[360px] sm:h-[480px] lg:h-[740px] w-full my-2 lg:my-0">
+            <div class="order-2 lg:col-span-7 lg:row-span-2 relative flex justify-center items-center h-[300px] sm:h-[420px] lg:h-[740px] w-full my-1 lg:my-0">
                 
                 <!-- 3D Canvas Container -->
                 <div id="canvas-container" class="relative w-full h-full flex items-center justify-center cursor-grab active:cursor-grabbing select-none">
@@ -119,7 +119,7 @@
                     </div>
 
                     <!-- Ambient Center Glow Behind 3D Cup -->
-                    <div id="cupGlow" class="absolute w-72 h-72 sm:w-[420px] sm:h-[420px] rounded-full bg-st-caramel/30 blur-3xl pointer-events-none transition-colors duration-700"></div>
+                    <div id="cupGlow" class="absolute w-64 h-64 sm:w-[420px] sm:h-[420px] rounded-full bg-st-caramel/30 blur-3xl pointer-events-none transition-colors duration-700"></div>
                 </div>
 
             </div>
@@ -128,44 +128,44 @@
             <!-- HERO BLOCK 3: DESCRIPTION, TAGS & CTA BUTTONS                 -->
             <!-- (Mobile Order 3; Desktop: Col 5)                              -->
             <!-- ============================================================= -->
-            <div class="order-3 lg:col-span-5 space-y-5 sm:space-y-6 z-20">
+            <div class="order-3 lg:col-span-5 space-y-4 sm:space-y-6 z-20">
 
                 <!-- Product Description -->
-                <p id="heroDescription" class="text-[#fff0d8]/85 text-sm sm:text-base max-w-md font-light leading-relaxed">
+                <p id="heroDescription" class="text-[#fff0d8]/85 text-xs sm:text-base max-w-md font-light leading-relaxed">
                     Rich espresso, golden caramel and silky cream in every indulgent sip.
                 </p>
 
                 <!-- Ingredient Tags: ESPRESSO | GOLDEN CARAMEL | SILKY CREAM -->
                 <div>
-                    <div id="heroIngredients" class="flex flex-wrap items-center gap-2 sm:gap-2.5">
-                        <span class="px-3.5 sm:px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-[11px] sm:text-xs font-semibold tracking-wider text-[#fff0d8]/90 uppercase hover:border-st-gold/50 transition">
+                    <div id="heroIngredients" class="flex flex-wrap items-center gap-1.5 sm:gap-2.5">
+                        <span class="px-3 sm:px-4 py-1 sm:py-1.5 rounded-full bg-white/5 border border-white/10 text-[10px] sm:text-xs font-semibold tracking-wider text-[#fff0d8]/90 uppercase hover:border-st-gold/50 transition">
                             ESPRESSO
                         </span>
-                        <span class="px-3.5 sm:px-4 py-1.5 rounded-full bg-st-caramel/25 border border-st-caramel/60 text-[11px] sm:text-xs font-semibold tracking-wider text-st-gold uppercase shadow-glow-caramel">
+                        <span class="px-3 sm:px-4 py-1 sm:py-1.5 rounded-full bg-st-caramel/25 border border-st-caramel/60 text-[10px] sm:text-xs font-semibold tracking-wider text-st-gold uppercase shadow-glow-caramel">
                             GOLDEN CARAMEL
                         </span>
-                        <span class="px-3.5 sm:px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-[11px] sm:text-xs font-semibold tracking-wider text-[#fff0d8]/90 uppercase hover:border-st-gold/50 transition">
+                        <span class="px-3 sm:px-4 py-1 sm:py-1.5 rounded-full bg-white/5 border border-white/10 text-[10px] sm:text-xs font-semibold tracking-wider text-[#fff0d8]/90 uppercase hover:border-st-gold/50 transition">
                             SILKY CREAM
                         </span>
                     </div>
                 </div>
 
                 <!-- Price Pill & Primary Action CTA (Matches Reference) -->
-                <div class="pt-2 flex flex-wrap items-center gap-3 sm:gap-6">
-                    <button id="heroOrderBtn" onclick="orderActiveDrink()" class="btn-shimmer btn-magnetic bg-gradient-to-r from-[#5a2818] via-[#8B4513] to-[#C47B43] hover:from-st-caramel hover:to-st-gold text-[#fff0d8] font-bold text-xs uppercase tracking-widest px-6 sm:px-8 py-3.5 rounded-full border border-st-gold/70 shadow-glow-caramel hover:scale-105 active:scale-95 transition-all duration-300 flex items-center gap-2.5">
+                <div class="pt-1 sm:pt-2 flex flex-wrap items-center gap-2.5 sm:gap-6">
+                    <button id="heroOrderBtn" onclick="orderActiveDrink()" class="btn-shimmer btn-magnetic bg-gradient-to-r from-[#5a2818] via-[#8B4513] to-[#C47B43] hover:from-st-caramel hover:to-st-gold text-[#fff0d8] font-bold text-[11px] sm:text-xs uppercase tracking-wider sm:tracking-widest px-5 sm:px-8 py-2.5 sm:py-3.5 rounded-full border border-st-gold/70 shadow-glow-caramel hover:scale-105 active:scale-95 transition-all duration-300 flex items-center gap-2">
                         <span>GOLDEN CARAMEL</span>
-                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                        <i class="fa-solid fa-arrow-right text-[10px] sm:text-xs"></i>
                     </button>
 
-                    <div class="px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-black/45 border border-st-gold/40 backdrop-blur-md shadow-lg flex items-center gap-2">
-                        <span class="text-[9px] uppercase tracking-widest text-[#fff0d8]/60 font-bold">FROM</span>
-                        <span id="heroPrice" class="font-cinzel text-xl sm:text-2xl font-black text-st-gold">
+                    <div class="px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-black/45 border border-st-gold/40 backdrop-blur-md shadow-lg flex items-center gap-1.5 sm:gap-2">
+                        <span class="text-[8px] sm:text-[9px] uppercase tracking-widest text-[#fff0d8]/60 font-bold">FROM</span>
+                        <span id="heroPrice" class="font-cinzel text-lg sm:text-2xl font-black text-st-gold">
                             $6.50
                         </span>
-                        <i class="fa-solid fa-seedling text-xs text-st-gold"></i>
+                        <i class="fa-solid fa-seedling text-[10px] sm:text-xs text-st-gold"></i>
                     </div>
 
-                    <a id="heroExploreBtn" href="{{ route('menu') }}" class="btn-magnetic px-4 sm:px-5 py-2.5 sm:py-3 rounded-full border border-white/15 text-st-cream hover:text-st-gold hover:border-st-gold/50 text-xs font-bold uppercase tracking-wider transition">
+                    <a id="heroExploreBtn" href="{{ route('menu') }}" class="btn-magnetic px-3.5 sm:px-5 py-2 sm:py-3 rounded-full border border-white/15 text-st-cream hover:text-st-gold hover:border-st-gold/50 text-[10px] sm:text-xs font-bold uppercase tracking-wider transition">
                         Explore Menu
                     </a>
                 </div>
@@ -1178,8 +1178,8 @@
     let velocity = { x: 0, y: 0 };
     let dragDist = 0;
     function getResponsiveCameraZ() {
-        if (window.innerWidth < 640) return 18.2;
-        if (window.innerWidth < 1024) return 16.5;
+        if (window.innerWidth < 640) return 17.2;
+        if (window.innerWidth < 1024) return 16.0;
         return 14.8;
     }
     let defaultCameraZ = getResponsiveCameraZ();
@@ -1203,6 +1203,7 @@
         scene = new THREE.Scene();
 
         // 2. Camera (Properly Framed - Generous Vertical Breathing Room)
+        defaultCameraZ = getResponsiveCameraZ();
         camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 100);
         camera.position.set(0, 0.25, defaultCameraZ);
 
@@ -1247,7 +1248,8 @@
 
         // 5. Main 3D Coffee Cup Group (Scaled & Positioned for Full Viewport Fit)
         cupGroup = new THREE.Group();
-        cupGroup.position.set(0, -0.75, 0);
+        const isMobile = window.innerWidth < 640;
+        cupGroup.position.set(0, isMobile ? 0.12 : -0.65, 0);
         cupGroup.scale.set(0.88, 0.88, 0.88);
         scene.add(cupGroup);
 
@@ -1357,7 +1359,7 @@
 
         // --- Signature Green Bamboo Straw (Scaled & Angle Fitted Inside Viewport) ---
         const strawGeo = new THREE.CylinderGeometry(0.11, 0.11, 7.8, 16);
-        strawGeo.translate(0, 3.2, 0);
+        strawGeo.translate(0, 3.0, 0);
         strawGeo.rotateZ(-0.18);
         strawGeo.rotateX(0.08);
         const strawMaterial = new THREE.MeshStandardMaterial({
@@ -1404,12 +1406,12 @@
         ctx.ellipse(270, 145, 14, 26, 0.4, 0, Math.PI * 2);
         ctx.fill();
 
-        // Text: CAFE
+        // Text: CAFÉ
         ctx.fillStyle = "#fff0d8";
         ctx.font = "bold 68px Cinzel, serif";
         ctx.textAlign = "center";
         ctx.letterSpacing = "6px";
-        ctx.fillText("CAFE", 256, 265);
+        ctx.fillText("CAFÉ", 256, 265);
 
         // Accent Line & Subtitle
         ctx.strokeStyle = "#e9b66b";
@@ -1461,22 +1463,6 @@
         splashMesh.userData = { type: 'caramel' };
         cupGroup.add(splashMesh);
 
-        // --- Flowing Milk Splash Droplet Arc ---
-        const milkCurve = new THREE.CatmullRomCurve3([
-            new THREE.Vector3(-1.2, -2.8, 1.4),
-            new THREE.Vector3(-1.8, -1.9, 2.0),
-            new THREE.Vector3(-2.4, -1.2, 1.6)
-        ]);
-        const milkGeo = new THREE.TubeGeometry(milkCurve, 32, 0.12, 10, false);
-        const milkMat = new THREE.MeshStandardMaterial({
-            color: 0xfffbf2,
-            roughness: 0.3,
-            metalness: 0.05
-        });
-        const milkMesh = new THREE.Mesh(milkGeo, milkMat);
-        milkMesh.userData = { type: 'cream' };
-        cupGroup.add(milkMesh);
-
         // 5.4 Circular Dark Wooden Roastery Pedestal (Exact Match to Atelier Reference Screen)
         const pedestalGeo = new THREE.CylinderGeometry(4.2, 4.4, 0.65, 48);
         const pedestalMat = new THREE.MeshStandardMaterial({
@@ -1513,9 +1499,6 @@
 
         // 8. Floating Crystal Ice Cubes
         createFloatingIceCubes();
-
-        // 8.5 Floating Green Coffee Leaves (Exact Match to Reference Screen)
-        createFloatingLeaves();
 
         // 9. Floating Ambient Micro-Particles
         createParticles();
@@ -2062,8 +2045,10 @@
         const height = container.clientHeight;
         camera.aspect = width / height;
         defaultCameraZ = getResponsiveCameraZ();
-        if (!isDragging && !isCinematicPlaying) {
+        const isMobile = window.innerWidth < 640;
+        if (!isDragging && !isCinematicPlaying && cupGroup) {
             camera.position.z = defaultCameraZ;
+            cupGroup.position.y = isMobile ? 0.12 : -0.65;
         }
         camera.updateProjectionMatrix();
         renderer.setSize(width, height);
@@ -2088,7 +2073,9 @@
 
                 // Idle Rotation & Gentle Float Bobbing (when velocity has dissipated)
                 if (autoRotate && !isCinematicPlaying && Math.abs(velocity.x) < 0.0004 && Math.abs(velocity.y) < 0.0004) {
-                    cupGroup.position.y = -0.75 + Math.sin(elapsedTime * 1.5) * 0.12;
+                    const isMobile = window.innerWidth < 640;
+                    const baseCupY = isMobile ? 0.12 : -0.65;
+                    cupGroup.position.y = baseCupY + Math.sin(elapsedTime * 1.5) * 0.08;
                     cupGroup.rotation.y += 0.0028;
                     cupGroup.rotation.y += (targetRotationY - cupGroup.rotation.y) * 0.035;
                     cupGroup.rotation.x += (targetRotationX - cupGroup.rotation.x) * 0.035;
@@ -2115,12 +2102,6 @@
                 ice.rotation.x += ice.userData.rotSpeedX;
                 ice.rotation.y += ice.userData.rotSpeedY;
                 ice.position.y = ice.userData.initialY + Math.cos(elapsedTime * ice.userData.floatSpeed) * 0.18;
-            });
-
-            floatingLeaves.forEach(leaf => {
-                leaf.rotation.x += leaf.userData.rotSpeedX;
-                leaf.rotation.y += leaf.userData.rotSpeedY;
-                leaf.position.y = leaf.userData.initialY + Math.sin(elapsedTime * leaf.userData.floatSpeed) * 0.22;
             });
 
             if (particlesMesh) {
@@ -2193,6 +2174,7 @@
           .to(cupGroup.rotation, { y: cupGroup.rotation.y + 2.8, x: -0.1, duration: 1.6, ease: "power2.inOut" }, "<")
           // 3. Return smoothly to initial framed perspective
           .to(camera.position, { x: 0, y: 0.25, z: defaultCameraZ, duration: 1.3, ease: "power2.out" })
+          .to(cupGroup.position, { y: window.innerWidth < 640 ? 0.12 : -0.65, duration: 1.3, ease: "power2.out" }, "<")
           .to(cupGroup.rotation, { x: 0, duration: 1.3, ease: "power2.out" }, "<");
     };
 
@@ -2217,8 +2199,9 @@
             icon.classList.add('fa-pause');
         }
 
+        const baseCupYReset = window.innerWidth < 640 ? 0.12 : -0.65;
         gsap.to(cupGroup.rotation, { x: 0, y: 0, z: 0, duration: 0.8, ease: "power2.out" });
-        gsap.to(cupGroup.position, { x: 0, y: -0.75, z: 0, duration: 0.8, ease: "power2.out" });
+        gsap.to(cupGroup.position, { x: 0, y: baseCupYReset, z: 0, duration: 0.8, ease: "power2.out" });
         gsap.to(cupGroup.scale, { x: 0.88, y: 0.88, z: 0.88, duration: 0.8, ease: "power2.out" });
         gsap.to(camera.position, { x: 0, y: 0.25, z: defaultCameraZ, duration: 0.8, ease: "power2.out" });
 
