@@ -4,7 +4,7 @@
 
 @section('content')
 
-<section class="py-20 bg-st-dark min-h-[85vh] flex items-center justify-center">
+<section class="pt-24 sm:pt-28 pb-16 bg-st-dark min-h-[85vh] flex items-center justify-center">
     <div class="max-w-md w-full mx-auto px-4 sm:px-6">
         
         <div class="bg-st-obsidian rounded-3xl p-8 sm:p-10 border border-white/10 shadow-2xl gsap-reveal-scale card-interactive">

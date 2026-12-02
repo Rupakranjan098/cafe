@@ -5,7 +5,7 @@
 @section('content')
 
 <!-- Header Banner -->
-<section class="bg-st-obsidian text-st-cream py-16 border-b border-white/10 relative overflow-hidden gsap-reveal">
+<section class="bg-st-obsidian text-st-cream pt-24 sm:pt-28 pb-16 border-b border-white/10 relative overflow-hidden gsap-reveal">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <span class="text-xs font-bold uppercase tracking-[0.25em] text-st-gold font-syne">Curated 3D Atelier Collection</span>
         <h1 class="font-cinzel text-4xl sm:text-5xl font-extrabold text-st-cream mt-2">The Cafe Menu</h1>

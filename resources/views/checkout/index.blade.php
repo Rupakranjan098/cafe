@@ -4,7 +4,7 @@
 
 @section('content')
 
-<section class="py-16 bg-st-dark min-h-[80vh]">
+<section class="pt-24 sm:pt-28 pb-16 bg-st-dark min-h-[80vh]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div class="mb-8 gsap-reveal">
@@ -18,13 +18,13 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 
                 <!-- Left 8 cols: Customer Details, Delivery Mode & Payment -->
-                <div class="lg:col-span-8 space-y-6 gsap-reveal-left">
+                <div class="lg:col-span-8 space-y-6 gsap-reveal-left min-w-0">
                     
                     <!-- 1. Fulfillment Mode -->
-                    <div class="bg-st-obsidian rounded-3xl p-6 sm:p-8 border border-white/10 shadow-2xl space-y-4 card-interactive">
-                        <h3 class="font-cinzel font-bold text-xl text-st-cream flex items-center gap-2">
-                            <span class="w-7 h-7 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center">1</span>
-                            Order Fulfillment Mode
+                    <div class="bg-st-obsidian rounded-3xl p-5 sm:p-8 border border-white/10 shadow-2xl space-y-4 card-interactive">
+                        <h3 class="font-cinzel font-bold text-lg sm:text-xl text-st-cream flex items-start sm:items-center gap-3">
+                            <span class="w-7 h-7 shrink-0 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center mt-0.5 sm:mt-0">1</span>
+                            <span>Order Fulfillment Mode</span>
                         </h3>
 
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
@@ -52,62 +52,62 @@
                     </div>
 
                     <!-- 2. Guest Information -->
-                    <div class="bg-st-obsidian rounded-3xl p-6 sm:p-8 border border-white/10 shadow-2xl space-y-4 card-interactive">
-                        <h3 class="font-cinzel font-bold text-xl text-st-cream flex items-center gap-2">
-                            <span class="w-7 h-7 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center">2</span>
-                            Contact Information
+                    <div class="bg-st-obsidian rounded-3xl p-5 sm:p-8 border border-white/10 shadow-2xl space-y-4 card-interactive">
+                        <h3 class="font-cinzel font-bold text-lg sm:text-xl text-st-cream flex items-start sm:items-center gap-3">
+                            <span class="w-7 h-7 shrink-0 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center mt-0.5 sm:mt-0">2</span>
+                            <span>Contact Information</span>
                         </h3>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                            <div>
+                            <div class="min-w-0">
                                 <label class="block text-xs font-bold text-st-cream/70 mb-1">Your Full Name *</label>
-                                <input type="text" name="customer_name" required value="{{ auth()->user()->name ?? old('customer_name') }}" placeholder="Alexander Brewmaster" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                                <input type="text" name="customer_name" required value="{{ auth()->user()->name ?? old('customer_name') }}" placeholder="Alexander Brewmaster" class="block w-full min-w-0 px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <label class="block text-xs font-bold text-st-cream/70 mb-1">Email Address *</label>
-                                <input type="email" name="customer_email" required value="{{ auth()->user()->email ?? old('customer_email') }}" placeholder="name@domain.com" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                                <input type="email" name="customer_email" required value="{{ auth()->user()->email ?? old('customer_email') }}" placeholder="name@domain.com" class="block w-full min-w-0 px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                             </div>
-                            <div class="sm:col-span-2">
+                            <div class="sm:col-span-2 min-w-0">
                                 <label class="block text-xs font-bold text-st-cream/70 mb-1">Phone Number *</label>
-                                <input type="tel" name="customer_phone" required value="{{ auth()->user()->phone ?? old('customer_phone') }}" placeholder="+1 (555) 747-8436" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                                <input type="tel" name="customer_phone" required value="{{ auth()->user()->phone ?? old('customer_phone') }}" placeholder="+1 (555) 747-8436" class="block w-full min-w-0 px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                             </div>
                         </div>
                     </div>
 
                     <!-- 3. Delivery Address -->
-                    <div id="addressSection" class="bg-st-obsidian rounded-3xl p-6 sm:p-8 border border-white/10 shadow-2xl space-y-4 transition-opacity card-interactive">
-                        <h3 class="font-cinzel font-bold text-xl text-st-cream flex items-center gap-2">
-                            <span class="w-7 h-7 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center">3</span>
-                            Delivery Destination
+                    <div id="addressSection" class="bg-st-obsidian rounded-3xl p-5 sm:p-8 border border-white/10 shadow-2xl space-y-4 transition-opacity card-interactive">
+                        <h3 class="font-cinzel font-bold text-lg sm:text-xl text-st-cream flex items-start sm:items-center gap-3">
+                            <span class="w-7 h-7 shrink-0 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center mt-0.5 sm:mt-0">3</span>
+                            <span>Delivery Destination</span>
                         </h3>
 
                         <div class="space-y-4 pt-2">
-                            <div>
+                            <div class="min-w-0">
                                 <label class="block text-xs font-bold text-st-cream/70 mb-1">Street Address *</label>
-                                <input type="text" name="delivery_address" value="{{ auth()->user()->address ?? old('delivery_address') }}" placeholder="104 Roosevelt Blvd, Apt 4B" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                                <input type="text" name="delivery_address" value="{{ auth()->user()->address ?? old('delivery_address') }}" placeholder="104 Roosevelt Blvd, Apt 4B" class="block w-full min-w-0 px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                             </div>
-                            <div class="grid grid-cols-2 gap-4">
-                                <div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="min-w-0">
                                     <label class="block text-xs font-bold text-st-cream/70 mb-1">City</label>
-                                    <input type="text" name="delivery_city" value="{{ old('delivery_city', 'New York') }}" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                                    <input type="text" name="delivery_city" value="{{ old('delivery_city', 'New York') }}" class="block w-full min-w-0 px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                                 </div>
-                                <div>
+                                <div class="min-w-0">
                                     <label class="block text-xs font-bold text-st-cream/70 mb-1">Postal Code</label>
-                                    <input type="text" name="delivery_postal_code" value="{{ old('delivery_postal_code', '10012') }}" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                                    <input type="text" name="delivery_postal_code" value="{{ old('delivery_postal_code', '10012') }}" class="block w-full min-w-0 px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                                 </div>
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <label class="block text-xs font-bold text-st-cream/70 mb-1">Special Delivery Notes</label>
-                                <textarea name="delivery_notes" rows="2" placeholder="Gate access code, contactless delivery notes..." class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold"></textarea>
+                                <textarea name="delivery_notes" rows="2" placeholder="Gate access code, contactless delivery notes..." class="block w-full min-w-0 px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold"></textarea>
                             </div>
                         </div>
                     </div>
 
                     <!-- 4. Payment Method -->
-                    <div class="bg-st-obsidian rounded-3xl p-6 sm:p-8 border border-white/10 shadow-2xl space-y-4 card-interactive">
-                        <h3 class="font-cinzel font-bold text-xl text-st-cream flex items-center gap-2">
-                            <span class="w-7 h-7 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center">4</span>
-                            Payment Method
+                    <div class="bg-st-obsidian rounded-3xl p-5 sm:p-8 border border-white/10 shadow-2xl space-y-4 card-interactive">
+                        <h3 class="font-cinzel font-bold text-lg sm:text-xl text-st-cream flex items-start sm:items-center gap-3">
+                            <span class="w-7 h-7 shrink-0 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center mt-0.5 sm:mt-0">4</span>
+                            <span>Payment Method</span>
                         </h3>
 
                         <div class="space-y-3 pt-2">

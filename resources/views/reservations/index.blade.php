@@ -15,30 +15,30 @@
     </div>
 </section>
 
-<section class="py-16 bg-st-dark min-h-[75vh]">
+<section class="py-12 sm:py-16 bg-st-dark min-h-[75vh]">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="bg-st-obsidian rounded-3xl p-6 sm:p-10 border border-white/10 shadow-2xl gsap-reveal card-interactive">
+        <div class="bg-st-obsidian rounded-3xl p-5 sm:p-10 border border-white/10 shadow-2xl gsap-reveal card-interactive overflow-hidden">
             
             <form action="{{ route('reservation.store') }}" method="POST" id="reservationForm" class="space-y-8">
                 @csrf
 
                 <!-- 1. Date, Time & Guests -->
                 <div>
-                    <h3 class="font-cinzel font-bold text-xl text-st-cream flex items-center gap-2 mb-4">
-                        <span class="w-7 h-7 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center">1</span>
-                        Choose Date, Time & Party Size
+                    <h3 class="font-cinzel font-bold text-lg sm:text-xl text-st-cream flex items-start sm:items-center gap-3 mb-4">
+                        <span class="w-7 h-7 shrink-0 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center mt-0.5 sm:mt-0">1</span>
+                        <span>Choose Date, Time & Party Size</span>
                     </h3>
 
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                        <div>
+                        <div class="min-w-0">
                             <label class="block text-xs font-bold text-st-cream/70 mb-1">Reservation Date *</label>
-                            <input type="date" name="reservation_date" id="resDate" required min="{{ date('Y-m-d') }}" value="{{ date('Y-m-d') }}" class="w-full px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                            <input type="date" name="reservation_date" id="resDate" required min="{{ date('Y-m-d') }}" value="{{ date('Y-m-d') }}" class="block w-full max-w-full min-w-0 appearance-none px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                         </div>
 
-                        <div>
+                        <div class="min-w-0">
                             <label class="block text-xs font-bold text-st-cream/70 mb-1">Reservation Time *</label>
-                            <select name="reservation_time" id="resTime" required class="w-full px-4 py-2.5 rounded-xl border border-white/15 bg-st-obsidian text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                            <select name="reservation_time" id="resTime" required class="block w-full max-w-full min-w-0 px-4 py-2.5 rounded-xl border border-white/15 bg-st-obsidian text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                                 <option value="09:00:00">09:00 AM (Morning Brew)</option>
                                 <option value="11:30:00">11:30 AM (Artisan Brunch)</option>
                                 <option value="14:00:00">02:00 PM (Afternoon Coffee & Pastries)</option>
@@ -49,9 +49,9 @@
                             </select>
                         </div>
 
-                        <div>
+                        <div class="min-w-0">
                             <label class="block text-xs font-bold text-st-cream/70 mb-1">Number of Guests *</label>
-                            <select name="guest_count" id="guestCount" required class="w-full px-4 py-2.5 rounded-xl border border-white/15 bg-st-obsidian text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                            <select name="guest_count" id="guestCount" required class="block w-full max-w-full min-w-0 px-4 py-2.5 rounded-xl border border-white/15 bg-st-obsidian text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                                 <option value="1">1 Person (Solo Reading / Work)</option>
                                 <option value="2" selected>2 Guests (Intimate Date)</option>
                                 <option value="4">4 Guests (Family / Friends)</option>
@@ -63,11 +63,11 @@
                     </div>
 
                     <!-- Live availability check trigger -->
-                    <div class="mt-4 flex items-center justify-between">
+                    <div class="mt-4 flex flex-wrap items-center justify-between gap-2">
                         <button type="button" onclick="checkTableAvailability()" class="text-xs font-bold text-st-gold hover:text-white underline flex items-center gap-1.5 transition">
                             <i class="fa-solid fa-arrows-rotate"></i> Check Live Table Availability
                         </button>
-                        <span id="availabilityBadge" class="text-xs font-semibold text-emerald-400 bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-500/30">
+                        <span id="availabilityBadge" class="text-xs font-semibold text-emerald-400 bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-500/30 whitespace-nowrap">
                             Tables Available
                         </span>
                     </div>
@@ -75,9 +75,9 @@
 
                 <!-- 2. Seating Preferences -->
                 <div class="pt-4 border-t border-white/10">
-                    <h3 class="font-cinzel font-bold text-xl text-st-cream flex items-center gap-2 mb-4">
-                        <span class="w-7 h-7 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center">2</span>
-                        Preferred Seating Area (Optional)
+                    <h3 class="font-cinzel font-bold text-lg sm:text-xl text-st-cream flex items-start sm:items-center gap-3 mb-4">
+                        <span class="w-7 h-7 shrink-0 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center mt-0.5 sm:mt-0">2</span>
+                        <span>Preferred Seating Area (Optional)</span>
                     </h3>
 
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
@@ -96,30 +96,30 @@
 
                 <!-- 3. Contact & Special Requests -->
                 <div class="pt-4 border-t border-white/10">
-                    <h3 class="font-cinzel font-bold text-xl text-st-cream flex items-center gap-2 mb-4">
-                        <span class="w-7 h-7 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center">3</span>
-                        Guest Contact & Requests
+                    <h3 class="font-cinzel font-bold text-lg sm:text-xl text-st-cream flex items-start sm:items-center gap-3 mb-4">
+                        <span class="w-7 h-7 shrink-0 rounded-full bg-gradient-to-r from-st-caramel to-st-gold text-st-dark text-xs font-bold flex items-center justify-center mt-0.5 sm:mt-0">3</span>
+                        <span>Guest Contact & Requests</span>
                     </h3>
 
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                        <div>
+                        <div class="min-w-0">
                             <label class="block text-xs font-bold text-st-cream/70 mb-1">Full Name *</label>
-                            <input type="text" name="customer_name" required value="{{ old('customer_name', auth()->user()->name ?? '') }}" class="w-full px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                            <input type="text" name="customer_name" required value="{{ old('customer_name', auth()->user()->name ?? '') }}" class="block w-full min-w-0 px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                         </div>
 
-                        <div>
+                        <div class="min-w-0">
                             <label class="block text-xs font-bold text-st-cream/70 mb-1">Email Address *</label>
-                            <input type="email" name="customer_email" required value="{{ old('customer_email', auth()->user()->email ?? '') }}" class="w-full px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                            <input type="email" name="customer_email" required value="{{ old('customer_email', auth()->user()->email ?? '') }}" class="block w-full min-w-0 px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                         </div>
 
-                        <div>
+                        <div class="min-w-0">
                             <label class="block text-xs font-bold text-st-cream/70 mb-1">Mobile Phone *</label>
-                            <input type="tel" name="customer_phone" required value="{{ old('customer_phone', auth()->user()->phone ?? '') }}" placeholder="+1 (555) 000-0000" class="w-full px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
+                            <input type="tel" name="customer_phone" required value="{{ old('customer_phone', auth()->user()->phone ?? '') }}" placeholder="+1 (555) 000-0000" class="block w-full min-w-0 px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold">
                         </div>
 
-                        <div class="sm:col-span-3">
+                        <div class="sm:col-span-3 min-w-0">
                             <label class="block text-xs font-bold text-st-cream/70 mb-1">Special Occasion or Dining Preferences (Optional)</label>
-                            <textarea name="special_requests" rows="3" placeholder="e.g., Anniversary flowers setup, high-chair needed for toddler, quiet corner for business meeting..." class="w-full px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold"></textarea>
+                            <textarea name="special_requests" rows="3" placeholder="e.g., Anniversary flowers setup, high-chair needed for toddler, quiet corner for business meeting..." class="block w-full min-w-0 px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 text-xs text-st-cream focus:outline-none focus:ring-1 focus:ring-st-gold"></textarea>
                         </div>
                     </div>
                 </div>

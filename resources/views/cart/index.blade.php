@@ -4,7 +4,7 @@
 
 @section('content')
 
-<section class="py-16 bg-st-dark min-h-[75vh]">
+<section class="pt-24 sm:pt-28 pb-16 bg-st-dark min-h-[75vh]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div class="mb-8 gsap-reveal">

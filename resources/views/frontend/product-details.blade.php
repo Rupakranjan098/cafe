@@ -5,7 +5,7 @@
 @section('content')
 
 <!-- Breadcrumb -->
-<div class="bg-st-obsidian border-b border-white/10 py-3.5">
+<div class="bg-st-obsidian border-b border-white/10 pt-24 sm:pt-28 pb-3.5">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-xs text-st-cream/60 flex items-center gap-2">
         <a href="{{ route('home') }}" class="hover:text-st-gold transition">Home</a>
         <span>&bull;</span>

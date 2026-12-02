@@ -262,6 +262,25 @@
             opacity: 1 !important;
             visibility: visible !important;
         }
+
+        /* Prevent iOS Safari / Mobile WebKit date & form inputs from overflowing parent cards */
+        input, select, textarea {
+            max-width: 100%;
+            min-width: 0;
+            box-sizing: border-box;
+        }
+        input[type="date"],
+        input[type="time"],
+        input[type="datetime-local"] {
+            display: block;
+            width: 100%;
+            -webkit-appearance: none;
+            appearance: none;
+            color-scheme: dark;
+        }
+        input[type="date"]::-webkit-date-and-time-value {
+            text-align: left;
+        }
     </style>
     @stack('styles')
 </head>

@@ -4,7 +4,7 @@
 
 @section('content')
 
-<section class="bg-st-obsidian text-white py-16 border-b border-white/10 text-center relative overflow-hidden">
+<section class="bg-st-obsidian text-white pt-24 sm:pt-28 pb-16 border-b border-white/10 text-center relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 gsap-reveal">
         <span class="text-xs font-bold uppercase tracking-[0.25em] text-st-gold font-syne">Community & Culture</span>
         <h1 class="font-cinzel text-4xl sm:text-5xl font-extrabold text-st-cream mt-1">Live Events & Workshops</h1>

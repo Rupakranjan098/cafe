@@ -2104,6 +2104,12 @@
                 ice.position.y = ice.userData.initialY + Math.cos(elapsedTime * ice.userData.floatSpeed) * 0.18;
             });
 
+            floatingLeaves.forEach(leaf => {
+                leaf.rotation.x += leaf.userData.rotSpeedX;
+                leaf.rotation.y += leaf.userData.rotSpeedY;
+                leaf.position.y = leaf.userData.initialY + Math.sin(elapsedTime * leaf.userData.floatSpeed) * 0.22;
+            });
+
             if (particlesMesh) {
                 particlesMesh.rotation.y = elapsedTime * 0.02;
             }
